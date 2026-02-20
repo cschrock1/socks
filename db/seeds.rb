@@ -54,7 +54,7 @@ user.save!
     age: 10,
     color: "black",
     description: "Minimalist sock with a deep appreciation for symmetry and order.",
-    gender: "non-binary",
+    gender: "male",
     height: "dress",
     name: "Mono"
   },
@@ -81,7 +81,7 @@ user.save!
     age: 6,
     color: "purple",
     description: "Creative sock who dreams of becoming a scarf one day.",
-    gender: "non-binary",
+    gender: "female",
     height: "knee-high",
     name: "Velour"
   }
